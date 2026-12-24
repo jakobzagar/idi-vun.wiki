@@ -42,7 +42,7 @@ Primeri:
 
 ## 5. Commit sporočila
 
-Uporabljamo Conventional Commits. Sporočila pišemo v angleščini ter naj bodo kratka in opisna.
+Uporabljamo Conventional Commits. Sporočila pišemo v slovenščini ter naj bodo kratka in opisna.
 
 Primeri:
 
